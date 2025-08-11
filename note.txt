@@ -1,0 +1,4 @@
+----------------------next----------------------
+
+-command to create project 
+- command to run  the project - npm run dev 
